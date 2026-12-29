@@ -1,0 +1,67 @@
+{
+    "name": "majid-shafik/filament-user-profile",
+    "description": "A zero-assumption, extensible 9/3 User Profile plugin for Filament 4 & 5 and Laravel 12 & 13 with avatar upload, account status card, optional Password Policy & collapsible 2FA integration, custom fields, info tabs, and full RTL/LTR Arabic & English support.",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "filament",
+        "filamentphp",
+        "filament-plugin",
+        "user-profile",
+        "edit-profile",
+        "two-factor",
+        "password-policy",
+        "rtl"
+    ],
+    "homepage": "https://github.com/Majid-Shafik/filament-user-profile",
+    "support": {
+        "issues": "https://github.com/Majid-Shafik/filament-user-profile/issues",
+        "source": "https://github.com/Majid-Shafik/filament-user-profile"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Majid Shafik",
+            "homepage": "https://github.com/Majid-Shafik",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "filament/filament": "^4.0|^5.0",
+        "illuminate/support": "^12.0|^13.0",
+        "spatie/laravel-package-tools": "^1.15"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MajidShafik\\FilamentUserProfile\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MajidShafik\\FilamentUserProfile\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "pint",
+        "test:lint": "pint --test"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MajidShafik\\FilamentUserProfile\\FilamentUserProfileServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
